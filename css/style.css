@@ -1,0 +1,15 @@
+:root {
+  --primary-color: #0066cc;
+  --text-color: #333;
+  --spacing: 1rem;
+  --radius: 4px;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text-color);
+  margin: 0;
+  padding: var(--spacing);
+}
+h1 {
+  color: var(--primary-color);
+}
